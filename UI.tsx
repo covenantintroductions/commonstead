@@ -1,0 +1,4 @@
+import { LucideIcon } from 'lucide-react';
+export function Badge({children,dark=false}:{children:React.ReactNode,dark?:boolean}){return <span className={`inline-flex items-center rounded-full px-3 py-1 text-xs font-bold ${dark?'bg-pine text-white':'bg-soft text-leaf'}`}>{children}</span>}
+export function SectionTitle({icon:Icon,title,subtitle}:{icon:LucideIcon,title:string,subtitle:string}){return <div className="mb-7 flex items-start gap-3"><div className="rounded-2xl bg-soft p-3 text-pine"><Icon size={24}/></div><div><h1 className="font-serif text-4xl font-bold tracking-tight text-pine md:text-5xl">{title}</h1><p className="mt-2 max-w-3xl text-moss">{subtitle}</p></div></div>}
+export function PageShell({children}:{children:React.ReactNode}){return <main className="mx-auto max-w-7xl px-5 py-10">{children}</main>}

@@ -1,0 +1,4 @@
+import Link from 'next/link';
+import { Home } from 'lucide-react';
+const nav = [['/','Home'],['/marketplace','Marketplace'],['/barter','Barter'],['/directory','Directory'],['/bulletin','Bulletin'],['/profile','Profile']];
+export function Header(){return <header className="sticky top-0 z-30 border-b border-line bg-cream/95 backdrop-blur"><div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4"><Link href="/" className="flex items-center gap-2"><span className="rounded-2xl bg-pine p-2 text-white"><Home size={21}/></span><span className="font-serif text-3xl font-bold text-pine">Commonstead</span></Link><nav className="hidden gap-1 md:flex">{nav.map(([href,label])=><Link key={href} href={href} className="rounded-full px-4 py-2 text-sm font-semibold text-moss hover:bg-soft hover:text-pine">{label}</Link>)}</nav><Link href="/signup" className="rounded-full bg-pine px-5 py-2 text-sm font-bold text-white shadow-soft">Join</Link></div></header>}
